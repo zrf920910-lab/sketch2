@@ -1,0 +1,20 @@
+{
+  "name": "AI智能简笔画临摹训练系统 - PWA Pro",
+  "short_name": "AI简笔画训练",
+  "description": "集结30大关卡、15种专业画笔、真实纸张扫描识别与AI视觉算法评分的专业简笔画学习培训系统",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#13131A",
+  "background_color": "#13131A",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='120' fill='%23007AFF'/><path d='M150 360 L256 140 L362 360 Z' fill='none' stroke='%23FFFFFF' stroke-width='36' stroke-linejoin='round'/><circle cx='256' cy='280' r='30' fill='%23FFCC00'/></svg>",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "design", "entertainment"],
+  "prefer_related_applications": false
+}
